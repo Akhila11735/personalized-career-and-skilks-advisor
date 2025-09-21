@@ -1,20 +1,81 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Personalized Career & Skills Advisor
 
-# Run and deploy your AI Studio app
+[Live Demo](https://personalized-career-and-skilks-advi.vercel.app/)
 
-This contains everything you need to run your app locally.
+An AI‑powered web app that provides personalized career guidance, skill recommendations, and study advice, using Google’s Gemini API.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1VOtV33rrXm4UYu5yBIP_XUqhOKG5vNYr
+---
 
-## Run Locally
+## 🚀 Features
 
-**Prerequisites:**  Node.js
+- Interactive smart form to collect user **interests, current skills, and career/study goals**  
+- Multiple modes: **Career**, **Studies**, **Motivation**, **Money**  
+- AI‑driven, dynamic recommendations based on user profile  
+- Clean & responsive UI built with error handling and a focus on usability
 
+---
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 🛠 Tech Stack
+
+- **Frontend:** React + TypeScript + Vite  
+- **Styling:** TailwindCSS  
+- **API:** Gemini API for AI‑powered recommendations
+
+---
+
+## 📦 Project Structure
+
+```
+/components       — Reusable UI parts (forms, cards, etc.)  
+/services         — Logic for communicating with the Gemini API or other backend tasks  
+/types.ts         — TypeScript types/interfaces  
+App.tsx           — Main application component  
+index.tsx         — Entry point for React render  
+vite.config.ts    — Vite configuration  
+package.json      — Project metadata & dependencies  
+```
+
+---
+
+## 🔧 Setup & Development
+
+1. Clone the repo  
+   ```bash
+   git clone https://github.com/Akhila11735/personalized-career-and-skilks-advisor.git
+   cd personalized-career-and-skilks-advisor
+   ```
+
+2. Install dependencies  
+   ```bash
+   npm install
+   ```
+
+3. Create a `.env.local` in the root, and add:  
+   ```
+   GEMINI_API_KEY=your_gemini_api_key_here
+   ```
+
+4. Start dev server  
+   ```bash
+   npm run dev
+   ```
+
+5. Visit `http://localhost:3000` (or whichever port is shown) to view locally.
+
+---
+
+## 🌐 Deployment
+
+This app is deployed on **Vercel**. Any pushes to `main` will automatically trigger a deployment.  
+Live version: **[https://personalized-career-and-skilks-advi.vercel.app/](https://personalized-career-and-skilks-advi.vercel.app/)**
+
+---
+
+## 🤝 Future Improvements
+
+- Add authentication so users can save profiles & track progress  
+- Expand modes or features (e.g. mentorship matching, peer feedback)  
+- Improve recommendations with more data / feedback loop  
+- Polish UI/UX (animations, mobile responsiveness)
+
+---
